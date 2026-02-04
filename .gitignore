@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+nohup.out
+
+# OS / Editor artifacts
+.DS_Store
+*.swp
+
+# Local only overrides
+/connection.py

@@ -1,0 +1,13 @@
+from aiogram import Router
+from .free_messages.text_free_message import router as text_message_router
+from .free_messages.image_free_message import router as image_free_message_router
+from .free_messages.delete_message_handler import router as delete_message_handler_router
+from .free_messages.inline_button_message_handler import router as inline_button_message_handler_router
+from .free_messages.inline_button_image_msg import router as inline_button_image_msg_router
+
+messages = Router()
+messages.include_router(text_message_router)
+messages.include_router(image_free_message_router)
+messages.include_router(delete_message_handler_router)
+messages.include_router(inline_button_message_handler_router)
+messages.include_router(inline_button_image_msg_router)
